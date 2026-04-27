@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Holidae | Packages</title>
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary">
+      <a class="brand" href="index.html">Holidae</a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="packages.html" aria-current="page">Packages</a></li>
+        <li><a href="package-detail.html">Featured Package</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <h1>Holiday Packages</h1>
+      <p>Browse our current deals. Use filters to find your ideal trip.</p>
+    </section>
+
+    <section class="section">
+  <h1>Holiday Packages</h1>
+  <p>Use filters to quickly find a trip that matches your budget and style.</p>
+
+  <!-- Filter + Sort controls (JS will read these) -->
+  <form class="controls" id="packageControls">
+    <label class="control">
+      Destination
+      <select id="filterDestination" name="destination">
+        <option value="all" selected>All</option>
+        <option value="beach">Beach</option>
+        <option value="city">City</option>
+        <option value="mountain">Mountain</option>
+      </select>
+    </label>
+
+    <label class="control">
+      Budget
+      <select id="filterBudget" name="budget">
+        <option value="all" selected>All</option>
+        <option value="under300">Under $300</option>
+        <option value="300to500">$300–$500</option>
+        <option value="500plus">$500+</option>
+      </select>
+    </label>
+
+    <label class="control">
+      Sort by
+      <select id="sortPrice" name="sort">
+        <option value="none" selected>Recommended</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+      </select>
+    </label>
+  </form>
+
+  <h2>All packages</h2>
+
+  <!-- JS will render cards into this grid -->
+  <div class="card-grid" id="packageGrid" aria-live="polite"></div>
+
+  <p class="results" id="resultsText"></p>
+</section>
+
+
+          <h3>Sunny Beach Escape</h3>
+          <p>3 nights • Flights included • From $399</p>
+          <a href="package-detail.html">View details</a>
+        </article>
+
+        <article class="card">
+          <h3>City Break Weekend</h3>
+          <p>2 nights • Central hotel • From $249</p>
+          <a href="package-detail.html">View details</a>
+        </article>
+
+        <article class="card">
+          <h3>Mountain Adventure</h3>
+          <p>5 nights • Guided tours • From $599</p>
+          <a href="package-detail.html">View details</a>
+        </article>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Holidae. Prototype website for assessment.</p>
+  </footer>
+</body>
+</html>

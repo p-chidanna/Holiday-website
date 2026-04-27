@@ -1,0 +1,284 @@
+/* =========================
+   Holidae - Base Styles
+   Mobile-first approach
+   ========================= */
+
+/* 1) A sensible default box model */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* 2) Basic page defaults */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  color: #111;
+  background: #e8f2fb;
+}
+
+/* 3) Make images responsive by default */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* 4) Common layout helpers */
+.section {
+  padding: 24px 16px;
+}
+
+.site-header,
+.site-footer {
+  padding: 16px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.site-footer {
+  border-top: 1px solid #e5e5e5;
+  border-bottom: none;
+}
+
+/* 5) Navigation */
+.navbar {
+  display: flex;
+  flex-direction: column; /* mobile: stack */
+  gap: 12px;
+}
+
+.brand {
+  font-size: 20px;
+  font-weight: 700;
+  text-decoration: none;
+  color: inherit;
+}
+
+.nav-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  display: flex;
+  flex-direction: column; /* mobile: vertical links */
+  gap: 8px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #0a58ca;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* 6) Hero section */
+.hero {
+  padding: 28px 16px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.hero h1 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 32px;
+  line-height: 1.15;
+}
+
+.hero p {
+  margin-top: 0;
+  margin-bottom: 16px;
+  max-width: 60ch;
+}
+
+/* 7) Button-like link */
+.button {
+  display: inline-block;
+  padding: 10px 14px;
+  border: 1px solid #111;
+  text-decoration: none;
+  color: #111;
+  border-radius: 6px;
+}
+
+/* 8) Cards (mobile: single column) */
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.card {
+  padding: 14px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+}
+
+.card h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+/* Controls (Filters/Sort) */
+.controls {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin: 16px 0 24px;
+  padding: 14px;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+}
+
+.control {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.control select {
+  padding: 10px;
+  border: 1px solid #cfcfcf;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.results {
+  margin-top: 12px;
+  color: #333;
+}
+
+/* =========================
+   Responsive breakpoints
+   ========================= */
+
+   /* Simple image gallery */
+.gallery {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.main-photo {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #e5e5e5;
+}
+
+.thumbs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.thumb {
+  padding: 0;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.thumb img {
+  width: 100%;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.promo-video {
+  width: 100%;
+  max-width: 900px;
+  border-radius: 10px;
+  border: 1px solid #e5e5e5;
+  display: block;
+}
+
+
+/* Tablet */
+@media (min-width: 600px) {
+  .navbar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .nav-links {
+    flex-direction: row;
+    gap: 16px;
+  }
+
+  .hero {
+    padding: 40px 24px;
+  }
+
+  .section {
+    padding: 32px 24px;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .controls {
+    grid-template-columns: repeat(3, 1fr);
+    align-items: end;
+  }
+
+  /* Gallery tablet tweak */
+  .thumb img {
+    height: 120px;
+  }
+}
+
+
+/* Desktop */
+@media (min-width: 900px) {
+  .hero {
+    padding: 56px 24px;
+  }
+
+  .hero-content {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .section {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .site-header,
+  .site-footer {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+.card img {
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+.tag {
+  display: inline-block;
+  padding: 2px 8px;
+  border: 1px solid #e5e5e5;
+  border-radius: 999px;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.card a {
+  color: #0a58ca;
+  text-decoration: none;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
